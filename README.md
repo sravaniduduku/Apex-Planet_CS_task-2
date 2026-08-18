@@ -1,10 +1,9 @@
-#  Task 2: Network Security & Scanning
+ Network Security & Scanning
 
 ##  Project Overview:
 
-This project was developed as part of the **Cybersecurity & Ethical Hacking Internship Program** by [ApexPlanet Software Pvt. Ltd.](https://www.apexplanet.in?utm_source=chatgpt.com).
 
-The objective of Task 2 is to understand the fundamentals of **Network Security, Reconnaissance, Port Scanning, Service Detection, and Security Analysis**. This project demonstrates how to identify open ports and running services on a target system using Python.
+The objective  is to understand the fundamentals of **Network Security, Reconnaissance, Port Scanning, Service Detection, and Security Analysis**. This project demonstrates how to identify open ports and running services on a target system using Python.
 
 
 ##  Objectives:
@@ -107,10 +106,3 @@ as specified in the Cybersecurity & Ethical Hacking Internship Program.
 
 **Duduku Sravani**
 
-Cybersecurity & Ethical Hacking Intern
-
-Passionate about Cybersecurity, Ethical Hacking, Artificial Intelligence, and Secure Software Development.
-
-##  Acknowledgement:
-
-Special thanks to [ApexPlanet Software Pvt. Ltd.](https://www.apexplanet.in?utm_source=chatgpt.com) for providing this internship opportunity and hands-on cybersecurity learning experience.
